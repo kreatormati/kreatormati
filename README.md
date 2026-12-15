@@ -1,2 +1,2 @@
 # kreatormati
-![](https://komarev.com/ghpvc/?kreatormati)
+![](https://komarev.com/ghpvc/?username=kreatormati)
